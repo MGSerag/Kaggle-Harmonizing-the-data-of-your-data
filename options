@@ -1,0 +1,9 @@
+Two-stage: (A) extract “global” experiment metadata once per paper; (B) per-file only for fields that vary by fraction/replicate.
+
+
+
+RAG: Embed METHODS chunks + retrieve top-k before Gemini (helps long papers).
+
+
+
+Distillation: Use Gemini labels to train a smaller local model for Kaggle submission if API use on platform is restricted.

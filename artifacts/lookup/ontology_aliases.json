@@ -1,0 +1,60 @@
+{
+  "Characteristics[AlkylationReagent]": {
+    "caa": "Chloroacetamide",
+    "chloroacetamide": "Chloroacetamide",
+    "iaa": "Iodoacetamide",
+    "iodoacetamide": "Iodoacetamide"
+  },
+  "Characteristics[CleavageAgent]": {
+    "asp-n": "Asp-N",
+    "glu-c": "Glu-C",
+    "lys-c": "Lys-C",
+    "lysc": "Lys-C",
+    "trypsin": "Trypsin",
+    "trypsin and lys-c": "Trypsin|Lys-C",
+    "trypsin/lys-c": "Trypsin|Lys-C"
+  },
+  "Characteristics[Label]": {
+    "label free": "label free sample",
+    "label free sample": "label free sample",
+    "label-free": "label free sample",
+    "lfq": "label free sample",
+    "silac": "SILAC",
+    "tmt": "TMT6plex"
+  },
+  "Characteristics[Organism]": {
+    "bos taurus": "Bos taurus",
+    "bovine": "Bos taurus",
+    "e. coli": "Escherichia coli",
+    "escherichia coli": "Escherichia coli",
+    "homo sapiens": "Homo sapiens",
+    "human": "Homo sapiens",
+    "mice": "Mus musculus",
+    "mouse": "Mus musculus",
+    "mus musculus": "Mus musculus",
+    "rat": "Rattus norvegicus"
+  },
+  "Characteristics[ReductionReagent]": {
+    "dtt": "DTT",
+    "tcep": "TCEP"
+  },
+  "Comment[FractionationMethod]": {
+    "high ph rp": "high pH RPLC",
+    "high ph rplc": "high pH RPLC",
+    "scx": "SCX",
+    "sds-page": "SDS-PAGE"
+  },
+  "Comment[FragmentationMethod]": {
+    "cid": "CID",
+    "etd": "ETD",
+    "ethcd": "EThcD",
+    "hcd": "HCD"
+  },
+  "Comment[Separation]": {
+    "lc-ms/ms": "LC-MS/MS",
+    "lc/lc": "LC/LC",
+    "nano lc": "nanoLC",
+    "nanolc": "nanoLC",
+    "rplc": "Reversed-Phase"
+  }
+}

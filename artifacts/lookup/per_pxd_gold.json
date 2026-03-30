@@ -1,0 +1,7101 @@
+{
+  "PXD000070": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellType]": [
+      "schizont"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "human erythrocytes"
+    ],
+    "Characteristics[Organism]": [
+      "plasmodium falciparum"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "1.0005 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "ETD",
+      "CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD000534": {
+    "Characteristics[CellType]": [
+      "epithelial cells of bile ducts"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "normal",
+      "cholangiocellular carcinoma"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "non-tumorous liver tissue",
+      "CCC tumor tissue",
+      "CCC tumor tissue and non-tumorous liver tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=propionamide;MT=variable;TA=C;AC=UNIMOD:24"
+    ],
+    "Characteristics[OrganismPart]": [
+      "liver"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.4 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=collision-induced dissociation;AC=MS:1000133"
+    ],
+    "Comment[Instrument]": [
+      "NT=LTQ Orbitrap Elite;AC=MS:1001910"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "NT=orbitrap;AC=MS:1000484"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "5 ppm"
+    ]
+  },
+  "PXD000561": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "Adult",
+      "Fetus"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "organism part"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Adrenal gland",
+      "Esophagus",
+      "Retina",
+      "Heart",
+      "Kidney",
+      "Liver",
+      "Lung",
+      "Placenta",
+      "Brain",
+      "Gut",
+      "Ovary",
+      "Testis",
+      "CD4 Tcells",
+      "Monocytes",
+      "NK cells",
+      "Platelets",
+      "Frontal cortex",
+      "Urinary bladder",
+      "B cells",
+      "CD8  Tcells",
+      "Colon",
+      "Gallbladder",
+      "Pancreas",
+      "Prostate",
+      "Rectum",
+      "Spinal cord",
+      "CD8 Tcells"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "Comment[FractionationMethod]": [
+      "NT=high pH RPLC;AC=PRIDE:0000564",
+      "NT=SDS-PAGE;AC=PRIDE:0000568"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.05 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos",
+      "AC=MS:1001910;NT=LTQ Orbitrap Elite"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD000651": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "uninfected"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "cerebrospinal fluid"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[CollisionEnergy]": [
+      "35 NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "2",
+      "31",
+      "9",
+      "6",
+      "27",
+      "20",
+      "14",
+      "35",
+      "24",
+      "8",
+      "3",
+      "29",
+      "22",
+      "15",
+      "21",
+      "4",
+      "16",
+      "1",
+      "34",
+      "19",
+      "36",
+      "28",
+      "13",
+      "10",
+      "37",
+      "26",
+      "18",
+      "32",
+      "7",
+      "23",
+      "25",
+      "17",
+      "5",
+      "30",
+      "33",
+      "11",
+      "12"
+    ],
+    "Comment[FractionationMethod]": [
+      "AC=PRIDE:0000124; NT=Sodium dodecyl sulfate polyacrylamide gel electrophoresis"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.7 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742; NT=LTQ Orbitrap Velos"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000264; NT=ion trap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ],
+    "Comment[Separation]": [
+      "AC=PRIDE:0000563;NT=Reversed-phase chromatography"
+    ]
+  },
+  "PXD000652": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "uninfected"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "cerebrospinal fluid"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[CollisionEnergy]": [
+      "35 NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "34",
+      "30",
+      "36",
+      "13",
+      "43",
+      "12",
+      "27",
+      "16",
+      "24",
+      "14",
+      "32",
+      "2",
+      "23",
+      "41",
+      "19",
+      "44",
+      "47",
+      "25",
+      "26",
+      "20",
+      "33",
+      "22",
+      "1",
+      "11",
+      "29",
+      "18",
+      "39",
+      "46",
+      "3",
+      "42",
+      "28",
+      "31",
+      "45",
+      "6",
+      "35",
+      "15",
+      "4",
+      "37",
+      "10",
+      "38",
+      "40",
+      "17",
+      "5",
+      "21",
+      "9",
+      "7"
+    ],
+    "Comment[FractionationMethod]": [
+      "AC=PRIDE:0000124; NT=Sodium dodecyl sulfate polyacrylamide gel electrophoresis"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.7 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742; NT=LTQ Orbitrap Velos"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000264; NT=ion trap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ],
+    "Comment[Separation]": [
+      "AC=PRIDE:0000563;NT=Reversed-phase chromatography"
+    ]
+  },
+  "PXD000999": {
+    "Characteristics[Age]": [
+      "31Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Black"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "HeLa cells"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell line"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;AC=UNIMOD:4;MT=fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "cervix"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female"
+    ],
+    "Comment[CollisionEnergy]": [
+      "25 NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "NT=Orbitrap;AC=MS:1000484"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "6 ppm"
+    ]
+  },
+  "PXD001061": {
+    "Characteristics[Age]": [
+      "31Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Black"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "Characteristics[CellLine]": [
+      "HeLa cells"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell line"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;AC=UNIMOD:4;MT=fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "cervix"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female"
+    ],
+    "Characteristics[Treatment]": [
+      "control condition",
+      "heat shock",
+      "proteasome inhibitor MG-132",
+      "proteasome inhibitor MG-133",
+      "proteasome inhibitor MG-134",
+      "proteasome inhibitor MG-135",
+      "proteasome inhibitor MG-136",
+      "proteasome inhibitor MG-137",
+      "proteasome inhibitor PR-619",
+      "proteasome inhibitor PR-620",
+      "proteasome inhibitor PR-621",
+      "proteasome inhibitor PR-622",
+      "proteasome inhibitor PR-623",
+      "proteasome inhibitor PR-624",
+      "proteasome inhibitor PR-625",
+      "proteasome inhibitor PR-626",
+      "proteasome inhibitor PR-627"
+    ],
+    "Comment[CollisionEnergy]": [
+      "25 NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "6 ppm"
+    ],
+    "FactorValue[Treatment]": [
+      "control condition",
+      "heat shock",
+      "proteasome inhibitor MG-132",
+      "proteasome inhibitor MG-133",
+      "proteasome inhibitor MG-134",
+      "proteasome inhibitor MG-135",
+      "proteasome inhibitor MG-136",
+      "proteasome inhibitor MG-137",
+      "proteasome inhibitor PR-619",
+      "proteasome inhibitor PR-620",
+      "proteasome inhibitor PR-621",
+      "proteasome inhibitor PR-622",
+      "proteasome inhibitor PR-623",
+      "proteasome inhibitor PR-624",
+      "proteasome inhibitor PR-625",
+      "proteasome inhibitor PR-626",
+      "proteasome inhibitor PR-627"
+    ]
+  },
+  "PXD001281": {
+    "Characteristics[BiologicalReplicate]": [
+      "0"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial cell"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "Label free"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "Comment[Instrument]": [
+      "LTQ Orbitrap Velos"
+    ]
+  },
+  "PXD001468": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "HEK-293 cell"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "embryo stage"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=Variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "kidney"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[CollisionEnergy]": [
+      "25% NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.01 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "5 ppm"
+    ]
+  },
+  "PXD001558": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "MDAMB231 subpopulation LM2-4175",
+      "HUVEC",
+      "MDAMB231 subpopulation LM2-4176",
+      "MDAMB231 subpopulation LM2-4177",
+      "MDAMB231 subpopulation LM2-4178",
+      "MDAMB231 subpopulation LM2-4179",
+      "MDAMB231 subpopulation LM2-4180",
+      "MDAMB231 subpopulation LM2-4181",
+      "MDAMB231 subpopulation LM2-4182",
+      "MDAMB231 subpopulation LM2-4183",
+      "MDAMB231 subpopulation LM2-4184",
+      "MDAMB231 subpopulation LM2-4185",
+      "MDAMB231 subpopulation LM2-4186"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial",
+      "endothelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "breast cancer"
+    ],
+    "Characteristics[Label]": [
+      "SILAC heavy",
+      "SILAC medium",
+      "SILAC light"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Comment[EnrichmentMethod]": [
+      "TIO2",
+      "none"
+    ],
+    "Comment[FractionIdentifier]": [
+      "cytoplasm",
+      "membrane"
+    ],
+    "Comment[Instrument]": [
+      "LTQ Orbitrap Velos"
+    ]
+  },
+  "PXD001725": {
+    "Characteristics[Age]": [
+      "54Y",
+      "64Y",
+      "73Y",
+      "72Y",
+      "78Y",
+      "49Y",
+      "32Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "Metastatic melanoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[OrganismPart]": [
+      "lymph node"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male",
+      "female"
+    ],
+    "Comment[CollisionEnergy]": [
+      "30% NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "1 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "1 Da"
+    ]
+  },
+  "PXD001819": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=trypsin/P;AC=MS:1001313"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "lysate"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[Organism]": [
+      "Saccharomyces cerevisiae"
+    ],
+    "Characteristics[SpikedCompound]": [
+      "CT=mixture;QY=12500 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=125 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=25000 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=2500 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=250 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=50000 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=5000 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=500 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=50 amol;CN=UPS1;CV=Standards Research Group"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.8 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "5 ppm"
+    ]
+  },
+  "PXD002029": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Normal healthy"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Human colon mucosa"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ]
+  },
+  "PXD002049": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "colon and rectal tumors"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Acetyl;AC=UNIMOD:1;PP=Protein N-term;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "colon"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[CollisionEnergy]": [
+      "35% NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "Comment[FractionationMethod]": [
+      "NT=Reversed-phase chromatography;AC=PRIDE:0000563"
+    ],
+    "Comment[Instrument]": [
+      "NT=LTQ Orbitrap Velos;AC=MS:1001742"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD002080": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Colon adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "Sigmoid Colon",
+      "Cecum",
+      "Hepatic Flexure",
+      "Ascending Colon"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=Variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Sigmoid Colon",
+      "Cecum",
+      "Hepatic Flexure",
+      "Ascending Colon"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Female",
+      "Male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ]
+  },
+  "PXD002081": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Colon adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "Ascending Colon",
+      "Sigmoid Colon",
+      "Cecum",
+      "Transverse Colon",
+      "Hepatic Flexure"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=Variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Ascending Colon",
+      "Sigmoid Colon",
+      "Cecum",
+      "Transverse Colon",
+      "Hepatic Flexure"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Female",
+      "Male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ]
+  },
+  "PXD002082": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Colon adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "Hepatic Flexure",
+      "Sigmoid Colon",
+      "Cecum",
+      "Transverse Colon",
+      "Ascending Colon"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=Variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Hepatic Flexure",
+      "Sigmoid Colon",
+      "Cecum",
+      "Transverse Colon",
+      "Ascending Colon"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Female",
+      "Male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ]
+  },
+  "PXD002084": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Colon adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "Sigmoid Colon",
+      "Ascending Colon"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=Variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Sigmoid Colon",
+      "Ascending Colon"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Female",
+      "Male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ]
+  },
+  "PXD002086": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Colon adenocarcinoma",
+      "Rectum adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "Transverse Colon",
+      "Cecum",
+      "Sigmoid Colon",
+      "Rectum",
+      "Rectosigmoid Junction"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=Variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Transverse Colon",
+      "Cecum",
+      "Sigmoid Colon",
+      "Rectum",
+      "Rectosigmoid Junction"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Male",
+      "Female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "8",
+      "9",
+      "10",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ]
+  },
+  "PXD002087": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Rectum adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "Rectum"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=Variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Rectum"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Male",
+      "Female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ]
+  },
+  "PXD002088": {
+    "Characteristics[Age]": [
+      "80",
+      "86",
+      "64",
+      "55",
+      "59",
+      "58",
+      "68",
+      "67",
+      "49",
+      "57"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "rectum adenocarcinoma",
+      "rectal mucinous adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "organism part"
+    ],
+    "Characteristics[OrganismPart]": [
+      "rectum"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Male",
+      "Female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ]
+  },
+  "PXD002222": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Xanthomonas oryzae pv. oryzae"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Leaf"
+    ],
+    "Characteristics[Organism]": [
+      "Oryza sativa"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "50 mmu"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD002266": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellType]": [
+      "schizonts"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127",
+      "TMT128",
+      "TMT129",
+      "TMT130",
+      "TMT131"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[Organism]": [
+      "plasmodium falciparum"
+    ],
+    "Characteristics[Treatment]": [
+      "vehicle",
+      "Compound 2"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD002395": {
+    "Characteristics[Age]": [
+      "58Y",
+      "48Y",
+      "30Y6M",
+      "15Y",
+      "14Y",
+      "53Y",
+      "50Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellLine]": [
+      "A549",
+      "HEK293",
+      "GAMG",
+      "HELA",
+      "HepG2",
+      "Jurkat",
+      "K562",
+      "MCF7",
+      "RKO",
+      "LanCap",
+      "U2OS",
+      "LnCap"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial",
+      "epithelial-like",
+      "lymphoblast"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin/P;AC=MS:1001313"
+    ],
+    "Characteristics[Depletion]": [
+      "no depletion"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "Fetus"
+    ],
+    "Characteristics[Disease]": [
+      "Lung adenocarcinoma",
+      "Glioblastoma",
+      "Human papillomavirus-related endocervical adenocarcinoma",
+      "Hepatoblastoma",
+      "Childhood T acute lymphoblastic leukemia",
+      "Chronic myelogenous leukemia, BCR-ABL1 positive",
+      "Invasive ductal carcinoma, not otherwise specified",
+      "Colon carcinoma",
+      "Prostate carcinoma",
+      "Osteosarcoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Acetyl;AC=UNIMOD:1;PP=Protein N-term;MT=Fixed"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Male",
+      "Female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "Comment[FractionationMethod]": [
+      "NT=Strong anion-exchange chromatography (SAX);AC=PRIDE:0000558"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "6 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=LTQ Orbitrap Velos;AC=MS:1001742"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[Separation]": [
+      "AC=PRIDE:0000558;NT=SAX"
+    ]
+  },
+  "PXD002870": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellPart]": [
+      "Cytosol",
+      "Mitochondrion",
+      "Nucleus"
+    ],
+    "Characteristics[CellType]": [
+      "cardiac"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "9W-12W"
+    ],
+    "Characteristics[Disease]": [
+      "normal"
+    ],
+    "Characteristics[Label]": [
+      "NT=metabolic label;AC=PRIDE:0000597"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Heart"
+    ],
+    "Characteristics[Organism]": [
+      "Mus musculus"
+    ],
+    "Characteristics[SamplingTime]": [
+      "0",
+      "1",
+      "3",
+      "5",
+      "7",
+      "10",
+      "14",
+      "2"
+    ],
+    "Characteristics[Strain]": [
+      "A/J",
+      "BALB/cJ",
+      "C57BL/6J",
+      "CE/J",
+      "DBA/2J",
+      "FVB/NJ"
+    ],
+    "Comment[EnrichmentMethod]": [
+      "enrichment of phosphorylated Protein"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "0",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "600 ppm"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001910;NT=LTQ Orbitrap Elite"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD003028": {
+    "Characteristics[CellType]": [
+      "organism part"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "Adult"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "organism part"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Saliva"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002523;NT=Q Exactive HF"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ]
+  },
+  "PXD003209": {
+    "Characteristics[Age]": [
+      "31Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Black"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "HeLa cells"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell line"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Dehydrated;AC=UNIMOD:23"
+    ],
+    "Characteristics[OrganismPart]": [
+      "cervix"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[Instrument]": [
+      "NT=LTQ Orbitrap Velos;AC=MS:1001742"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "NT=Orbitrap;AC=MS:1000484"
+    ]
+  },
+  "PXD003531": {
+    "Characteristics[Age]": [
+      "60Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Caucasian"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "not applicable",
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellLine]": [
+      "not applicable",
+      "OVCAR3"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial cells"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Lys-C;AC=MS:1001309"
+    ],
+    "Characteristics[Compound]": [
+      "none",
+      "CDK7 inhibitor THZ1",
+      "MEK inhibitor U0126"
+    ],
+    "Characteristics[Disease]": [
+      "high grade serous ovarian cancer",
+      "normal",
+      "epithelial ovarian cancer"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[OrganismPart]": [
+      "ascites",
+      "distal fallopian tube epithelium",
+      "ovarian surface epithelium",
+      "not applicable"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female"
+    ],
+    "Comment[CollisionEnergy]": [
+      "25% CE",
+      "28% NCE"
+    ],
+    "Comment[EnrichmentMethod]": [
+      "no enrichment",
+      "enrichment of phosphorylated Protein"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911",
+      "AC=MS:1002877;NT=Q Exactive HF-X"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "7 ppm"
+    ]
+  },
+  "PXD003668": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellLine]": [
+      "DOV13",
+      "OVCA433",
+      "OVISE",
+      "IOSE7576",
+      "SKOV3IP1",
+      "A2780CP70",
+      "A2780",
+      "IOSE397",
+      "ME180C13",
+      "TOV112D",
+      "ME180",
+      "IGROV1CP",
+      "IGROV1",
+      "TOV112DR",
+      "TOV113DR",
+      "TOV114DR",
+      "TYKNU",
+      "KURAMOCHI",
+      "SNU119",
+      "SNU120",
+      "SNU121",
+      "PEO1",
+      "PEO4",
+      "TYKNUCP",
+      "fallopian tube epithelial cells",
+      "59M",
+      "CAOV3",
+      "COV318",
+      "HEYA8",
+      "JHOS2",
+      "JHOS4",
+      "OVCAR3",
+      "OVCAR5",
+      "OVKATE",
+      "OVSAHO"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "ovarian cancer"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell",
+      "organism part"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Left ovary",
+      "ovarian",
+      "Right ovary"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ]
+  },
+  "PXD003977": {
+    "Characteristics[Age]": [
+      "69Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Caucasian"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "MCF-7"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001915;NT=leukocyte elastase",
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "breast adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "breast"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 Da",
+      "0.05 Da"
+    ],
+    "Comment[Instrument]": [
+      "NT=Orbitrap Fusion Lumos;AC=MS:1002732"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD004143": {
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "normal"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "dorsolateral prefrontal cortex"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10ppm"
+    ]
+  },
+  "PXD004242": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Depletion]": [
+      "no depletion",
+      "depleted fraction"
+    ],
+    "Characteristics[Disease]": [
+      "obesity",
+      "uninfected"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "blood plasma"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[SamplingTime]": [
+      "-8W",
+      "0W",
+      "4W",
+      "13W",
+      "26W",
+      "39W",
+      "52W",
+      "not applicable"
+    ],
+    "Characteristics[Sex]": [
+      "female",
+      "male"
+    ],
+    "Comment[CollisionEnergy]": [
+      "27 NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FractionationMethod]": [
+      "no fractionation"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002523; NT=Q Exactive HF"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "7 ppm"
+    ],
+    "Comment[Separation]": [
+      "AC=PRIDE:0000563;NT=Reversed-phase chromatography"
+    ]
+  },
+  "PXD004613": {
+    "Characteristics[Age]": [
+      "31Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Black"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellLine]": [
+      "HeLa cells"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell line"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;AC=UNIMOD:4;MT=fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "cervix"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female"
+    ],
+    "Characteristics[Treatment]": [
+      "GST:C-terminus domain of Repo-Man",
+      "GST alone",
+      "GST:Repo-Man1-135 proteins incubated with HeLa nucleosomes"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "NT=Orbitrap;AC=MS:1000484",
+      "NT=Orbitrap;AC=MS:1000485",
+      "NT=Orbitrap;AC=MS:1000486",
+      "NT=Orbitrap;AC=MS:1000487",
+      "NT=Orbitrap;AC=MS:1000488",
+      "NT=Orbitrap;AC=MS:1000489",
+      "NT=Orbitrap;AC=MS:1000490"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ],
+    "FactorValue[Treatment]": [
+      "GST:C-terminus domain of Repo-Man",
+      "GST alone",
+      "GST:Repo-Man1-135 proteins incubated with HeLa nucleosomes"
+    ]
+  },
+  "PXD004682": {
+    "Characteristics[AncestryCategory]": [
+      "white"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "control",
+      "squamous  cell carcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=Variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "lung tumor-adjacent tissues",
+      "lung squamous  cell carcinoma tissue"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.05 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002634;NT=Q Exactive Plus"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD004683": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "squamous cell carcinoma"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127",
+      "TMT128",
+      "TMT129"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "AC=UNIMOD:35;NT=Oxidation;MT=Variable;TA=M"
+    ],
+    "Characteristics[OrganismPart]": [
+      "lung"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.05 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002634;NT=Q Exactive Plus"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD004684": {
+    "Characteristics[AncestryCategory]": [
+      "white"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "control",
+      "squamous cell carcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "AC=UNIMOD:35;NT=Oxidation;MT=Variable;TA=M"
+    ],
+    "Characteristics[OrganismPart]": [
+      "lung tumor-adjacent tissues",
+      "lung squamous cell carcinoma tissue"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.05 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002634;NT=Q Exactive Plus"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD004705": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Leaf"
+    ],
+    "Characteristics[Organism]": [
+      "Oryza sativa"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "50 mmu"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD004732": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "synthetic"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[SyntheticPeptide]": [
+      "synthetic"
+    ],
+    "Comment[CollisionEnergy]": [
+      "20 NCE",
+      "25 NCE",
+      "28 NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FractionationMethod]": [
+      "no fractionation"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID",
+      "AC=MS:1000422;NT=HCD",
+      "AC=MS:1000598;NT=ETD"
+    ],
+    "Comment[Instrument]": [
+      "NT=Orbitrap Fusion Lumos;AC=MS:1002731"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000264; NT=IonTrap",
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ],
+    "Comment[Separation]": [
+      "NT=High-performance liquid chromatography;AC=PRIDE:0000565"
+    ]
+  },
+  "PXD004939": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Leaf"
+    ],
+    "Characteristics[Organism]": [
+      "Oryza sativa"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "50 mmu"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD004987": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "normal"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[OrganismPart]": [
+      "NT=Brain;AC=BTO:0000142"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.4 Da"
+    ],
+    "Comment[Instrument]": [
+      "NT=LTQ Orbitrap Elite;AC=MS:1001910"
+    ],
+    "Comment[NumberOfMissedCleavages]": [
+      "1"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "5 ppm"
+    ]
+  },
+  "PXD005207": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellType]": [
+      "schizonts"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "ITRAQ114",
+      "ITRAQ115",
+      "ITRAQ116",
+      "ITRAQ117"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[Organism]": [
+      "plasmodium falciparum"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002732;NT=Orbitrap Fusion Lumos"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD005354": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001313;NT=Trypsin/P"
+    ],
+    "Characteristics[Disease]": [
+      "colorectal cancer"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "organism part"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[OrganismPart]": [
+      "colorectal"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "9",
+      "17",
+      "2",
+      "10",
+      "18",
+      "3",
+      "11",
+      "19",
+      "4",
+      "12",
+      "20",
+      "5",
+      "13",
+      "21",
+      "6",
+      "14",
+      "22",
+      "7",
+      "15",
+      "23",
+      "8",
+      "16",
+      "24"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "4.5 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD005355": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001313;NT=Trypsin/P"
+    ],
+    "Characteristics[Disease]": [
+      "colorectal cancer"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "organism part"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[OrganismPart]": [
+      "colorectal"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "4.5 ppm"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001910;NT=LTQ Orbitrap Elite"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "120 ppm"
+    ]
+  },
+  "PXD005445": {
+    "Characteristics[Age]": [
+      "not applicable",
+      "1726D",
+      "5741D",
+      "386D",
+      "631D",
+      "13771D",
+      "11216D",
+      "7201D",
+      "14866D",
+      "8661D",
+      "3186D",
+      "996D",
+      "13406D",
+      "1361D",
+      "4281D"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "not applicable",
+      "African",
+      "European"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellType]": [
+      "not applicable"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Depletion]": [
+      "no depletion"
+    ],
+    "Characteristics[Disease]": [
+      "uninfected"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "brain"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "not applicable",
+      "male",
+      "female"
+    ],
+    "Comment[CollisionEnergy]": [
+      "28 NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "not applicable"
+    ],
+    "Comment[FractionationMethod]": [
+      "AC=PRIDE:0000564; NT=High-pH reversed-phase chromatography",
+      "no fractionation"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002634; NT=Q Exactive Plus"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[Separation]": [
+      "AC=PRIDE:0000563;NT=Reversed-phase chromatography"
+    ]
+  },
+  "PXD005463": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "YPH499"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Label]": [
+      "AC=PRIDE:0000615;NT=SILAC heavy R:13C(6)15N(4)",
+      "AC=PRIDE:0000611;NT=SILAC light R:12C(6)14N(4)"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[Organism]": [
+      "Saccharomyces cerevisiae"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=collision-induced dissociation;AC=MS:1000133"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002634;NT=Q Exactive Plus"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD005539": {
+    "Characteristics[Age]": [
+      "54Y",
+      "53Y",
+      "51Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Caucasian"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "A375",
+      "C32TG",
+      "SK-MEL-28"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial",
+      "melanoma"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "malignant melanoma",
+      "amelanotic melanoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=Variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "skin"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female",
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.60 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=collision-induced dissociation;AC=MS:1000133"
+    ],
+    "Comment[Instrument]": [
+      "NT= LTQ Orbitrap Elite;AC=MS:1001910"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD005554": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251",
+      "not applicable"
+    ],
+    "Characteristics[Disease]": [
+      "normal",
+      "metastatic ovarian high grade serous adenocarcinoma",
+      "triple-negative breast cancer"
+    ],
+    "Characteristics[Label]": [
+      "label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=Unimod:4;MT=Fixed;PP=Anywhere;TA=C"
+    ],
+    "Characteristics[OrganismPart]": [
+      "omentum",
+      "breast"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "F"
+    ],
+    "Comment[EnrichmentMethod]": [
+      "NT= Extraction purification;AC=NCIT:C113061"
+    ],
+    "Comment[FractionIdentifier]": [
+      "not applicable",
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "not  applicable"
+    ],
+    "Comment[FractionationMethod]": [
+      "not applicable",
+      "high-pH reversed-phase chromatography (hpHRP)"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.8 Da"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "normal",
+      "metastatic ovarian high grade serous adenocarcinoma",
+      "triple-negative breast cancer"
+    ]
+  },
+  "PXD005780": {
+    "Characteristics[Age]": [
+      "39Y",
+      "33Y",
+      "48Y",
+      "45Y",
+      "27Y",
+      "44Y",
+      "23Y",
+      "38Y",
+      "24Y",
+      "22Y"
+    ],
+    "Characteristics[BMI]": [
+      "26.5",
+      "20.5",
+      "29.0",
+      "27.7",
+      "20.7",
+      "27.0",
+      "19.3",
+      "23.2",
+      "24.2",
+      "22.8",
+      "18.4",
+      "20.1",
+      "31.2",
+      "22.0"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "normal"
+    ],
+    "Characteristics[Label]": [
+      "label free"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[Organism]": [
+      "feces metagenome"
+    ],
+    "Characteristics[Sex]": [
+      "female",
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.2 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1000449;NT=LTQ Orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD006003": {
+    "Characteristics[Age]": [
+      "64Y",
+      "62Y",
+      "80Y",
+      "81Y",
+      "75Y",
+      "57Y",
+      "37Y",
+      "76Y",
+      "34Y",
+      "67Y",
+      "85Y",
+      "46Y",
+      "66Y",
+      "38Y",
+      "36Y",
+      "31Y",
+      "70Y",
+      "77Y",
+      "45Y",
+      "73Y",
+      "83Y",
+      "63Y",
+      "61Y",
+      "33Y",
+      "55Y",
+      "54Y",
+      "41Y",
+      "52Y",
+      "28Y",
+      "68Y",
+      "51Y",
+      "65Y",
+      "71Y",
+      "59Y",
+      "43Y",
+      "60Y",
+      "53Y",
+      "50Y",
+      "49Y",
+      "42Y",
+      "39Y",
+      "40Y",
+      "87Y",
+      "86Y",
+      "74Y",
+      "21Y",
+      "32Y",
+      "44Y",
+      "89Y",
+      "84Y",
+      "78Y",
+      "not applicable"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "not applicable",
+      "WM266-4, WM115, A375, Mel526, Mel624"
+    ],
+    "Characteristics[CellType]": [
+      "not applicable",
+      "melanoma cell"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Compound]": [
+      "a-PD1",
+      "TIL",
+      "not applicable"
+    ],
+    "Characteristics[Disease]": [
+      "melanoma"
+    ],
+    "Characteristics[Label]": [
+      "Unlabeled sample",
+      "SILAC heavy"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4; MT=Fixed; TA=C"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female",
+      "male",
+      "not applicable"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8",
+      "11"
+    ],
+    "Comment[Instrument]": [
+      "Q Exactive Plus"
+    ]
+  },
+  "PXD006195": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellType]": [
+      "cell culture"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin/P;AC=MS:1001313"
+    ],
+    "Characteristics[GrowthRate]": [
+      "slow",
+      "medium",
+      "fast"
+    ],
+    "Characteristics[Label]": [
+      "AC=PRIDE:0000611;NT=SILAC light R:12C(6)14N(4)",
+      "AC=PRIDE:0000615;NT=SILAC heavy R:13C(6)15N(4)"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=variable;PP=Anywhere;AC=Unimod:35;TA=M;MM=15"
+    ],
+    "Characteristics[OrganismPart]": [
+      "AC=PATO:0001728;NT=multi-cellular organismal disposition"
+    ],
+    "Characteristics[Organism]": [
+      "Escherichia coli"
+    ],
+    "Characteristics[Temperature]": [
+      "30",
+      "37",
+      "40"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=collision-induced dissociation;AC=MS:1000133"
+    ],
+    "Comment[Instrument]": [
+      "NT=LTQ Orbitrap Elite;AC=MS:1001910"
+    ],
+    "FactorValue[Temperature]": [
+      "30",
+      "37",
+      "40"
+    ]
+  },
+  "PXD006233": {
+    "Characteristics[Age]": [
+      "69",
+      "62",
+      "67",
+      "65",
+      "68",
+      "63"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "Normal",
+      "Alzheimer's and cerebrovascular disease"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "middle temporal lobe, BA21 region"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male",
+      "female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.05 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "Normal",
+      "Alzheimer's and cerebrovascular disease"
+    ]
+  },
+  "PXD006401": {
+    "Characteristics[Age]": [
+      "6 month"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "not applicable"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "mouse 1",
+      "human 1",
+      "human 2"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "Formalin-fixed paraffin-embedded tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "kidney",
+      "tonsil"
+    ],
+    "Characteristics[Organism]": [
+      "mus musculus",
+      "homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male"
+    ],
+    "Characteristics[Staining]": [
+      "unstained",
+      "H&E",
+      "hematoxylin",
+      "hemalum"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002634;NT=Q Exactive Plus"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ]
+  },
+  "PXD006675": {
+    "Characteristics[Age]": [
+      "22",
+      "21",
+      "47",
+      "76",
+      "78",
+      "74"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellType]": [
+      "KF",
+      "SMC",
+      "AF",
+      "EC"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "trauma victims",
+      "atrial fibrillation"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue",
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;AC=UNIMOD:4;MT=fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "heart"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male",
+      "female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive HF;AC=MS:1002523"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ]
+  },
+  "PXD007073": {
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Brain meningioma",
+      "Normal"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Brain"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001742;NT=LTQ Orbitrap Velos"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[NumberOfMissedCleavages]": [
+      "2"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ]
+  },
+  "PXD007160": {
+    "Characteristics[Age]": [
+      "65Y",
+      "55Y",
+      "70Y",
+      "72Y",
+      "66Y",
+      "77Y",
+      "62Y",
+      "60Y",
+      "75Y",
+      "78Y",
+      "85Y",
+      "64Y",
+      "69Y",
+      "59Y",
+      "67Y",
+      "58Y",
+      "71Y",
+      "61Y",
+      "52Y",
+      "57Y",
+      "68Y",
+      "45Y",
+      "83Y",
+      "74Y",
+      "79Y",
+      "84Y"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "Alzheimer's disease",
+      "control",
+      "Parkinson's disease",
+      "Alzheimer's disease/Parkinson's disease",
+      "Alzheimer's disease 3",
+      "Alzheimer's disease 4",
+      "control3",
+      "control4",
+      "Parkinson's disease3",
+      "Parkinson's disease4",
+      "Alzheimer's disease/Parkinson's disease3",
+      "Alzheimer's disease/Parkinson's disease4",
+      "Alzheimer's disease 5",
+      "Alzheimer's disease 6",
+      "control5",
+      "control6",
+      "Parkinson's disease6",
+      "Parkinson's disease7",
+      "Alzheimer's disease/Parkinson's disease5",
+      "Alzheimer's disease/Parkinson's disease6",
+      "Alzheimer's disease 7",
+      "Alzheimer's disease 8",
+      "control7",
+      "control8",
+      "Parkinson's disease8",
+      "Alzheimer's disease/Parkinson's disease7",
+      "Alzheimer's disease/Parkinson's disease8",
+      "Alzheimer's disease 9",
+      "Alzheimer's disease0",
+      "control9",
+      "control0",
+      "Parkinson's disease9",
+      "Parkinson's disease0",
+      "Alzheimer's disease/Parkinson's disease9",
+      "Alzheimer's disease/Parkinson's disease0",
+      "Parkinson's disease5"
+    ],
+    "Characteristics[Label]": [
+      "TMT127C",
+      "TMT127N",
+      "TMT128C",
+      "TMT128N",
+      "TMT129C",
+      "TMT129N",
+      "TMT130C",
+      "TMT130N"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "brain"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female",
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "19b",
+      "20",
+      "21"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.6 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1000639;NT=Orbitrap Fusion"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "Alzheimer's disease",
+      "control",
+      "Parkinson's disease",
+      "Alzheimer's disease/Parkinson's disease",
+      "Alzheimer's disease 3",
+      "Alzheimer's disease 4",
+      "control3",
+      "control4",
+      "Parkinson's disease3",
+      "Parkinson's disease4",
+      "Alzheimer's disease/Parkinson's disease3",
+      "Alzheimer's disease/Parkinson's disease4",
+      "Alzheimer's disease 5",
+      "Alzheimer's disease 6",
+      "control5",
+      "control6",
+      "Parkinson's disease6",
+      "Parkinson's disease7",
+      "Alzheimer's disease/Parkinson's disease5",
+      "Alzheimer's disease/Parkinson's disease6",
+      "Alzheimer's disease 7",
+      "Alzheimer's disease 8",
+      "control7",
+      "control8",
+      "Parkinson's disease8",
+      "Alzheimer's disease/Parkinson's disease7",
+      "Alzheimer's disease/Parkinson's disease8",
+      "Alzheimer's disease 9",
+      "Alzheimer's disease0",
+      "control9",
+      "control0",
+      "Parkinson's disease9",
+      "Parkinson's disease0",
+      "Alzheimer's disease/Parkinson's disease9",
+      "Alzheimer's disease/Parkinson's disease0",
+      "Parkinson's disease5"
+    ]
+  },
+  "PXD007555": {
+    "Characteristics[Age]": [
+      "anonymized"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251",
+      "NT=Trypsin;AC=MS:1001252",
+      "NT=Trypsin;AC=MS:1001253",
+      "NT=Trypsin;AC=MS:1001254",
+      "NT=Trypsin;AC=MS:1001255",
+      "NT=Trypsin;AC=MS:1001256",
+      "NT=Trypsin;AC=MS:1001257",
+      "NT=Trypsin;AC=MS:1001258",
+      "NT=Trypsin;AC=MS:1001259",
+      "NT=Trypsin;AC=MS:1001260",
+      "NT=Trypsin;AC=MS:1001261",
+      "NT=Trypsin;AC=MS:1001262",
+      "NT=Trypsin;AC=MS:1001263",
+      "NT=Trypsin;AC=MS:1001264",
+      "NT=Trypsin;AC=MS:1001265",
+      "NT=Trypsin;AC=MS:1001266",
+      "NT=Trypsin;AC=MS:1001267",
+      "NT=Trypsin;AC=MS:1001268",
+      "NT=Trypsin;AC=MS:1001269",
+      "NT=Trypsin;AC=MS:1001270",
+      "NT=Trypsin;AC=MS:1001271",
+      "NT=Trypsin;AC=MS:1001272",
+      "NT=Trypsin;AC=MS:1001273",
+      "NT=Trypsin;AC=MS:1001274",
+      "NT=Trypsin;AC=MS:1001275",
+      "NT=Trypsin;AC=MS:1001276",
+      "NT=Trypsin;AC=MS:1001277",
+      "NT=Trypsin;AC=MS:1001278",
+      "NT=Trypsin;AC=MS:1001279",
+      "NT=Trypsin;AC=MS:1001280",
+      "NT=Trypsin;AC=MS:1001281",
+      "NT=Trypsin;AC=MS:1001282",
+      "NT=Trypsin;AC=MS:1001283",
+      "NT=Trypsin;AC=MS:1001284",
+      "NT=Trypsin;AC=MS:1001285",
+      "NT=Trypsin;AC=MS:1001286"
+    ],
+    "Characteristics[Disease]": [
+      "NT = healthy; AC = HP:0032322"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl; MT=fixed; PP=Anywhere;AC=Unimod:4; TA=C; MM= 57.021464; CF=H(3)C(2)NO"
+    ],
+    "Characteristics[OrganismPart]": [
+      "NT=cerebrospinal fluid;AC=UBERON:0001359"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "anonymized"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=HCD; AC = PRIDE:0000590"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive; AC = MS:1001911"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "5 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "NT = healthy; AC = HP:0032322"
+    ]
+  },
+  "PXD008012": {
+    "Characteristics[Age]": [
+      "50Y",
+      "51Y",
+      "74Y",
+      "38Y",
+      "52Y",
+      "44Y",
+      "23Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Caucasian",
+      "Black"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "HCC38",
+      "MDA-MB-231",
+      "Hs578T",
+      "MDA-MB-468",
+      "MDA-MB-415",
+      "HCC1143",
+      "MDA-MB-157",
+      "BT483",
+      "HCC1937",
+      "not applicable"
+    ],
+    "Characteristics[CellType]": [
+      "Epithelial",
+      "not applicable"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "Triple-negative breast cancer"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell line",
+      "Biopsy"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[OrganismPart]": [
+      "breast"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female"
+    ],
+    "Comment[CollisionEnergy]": [
+      "35% NCE"
+    ],
+    "Comment[EnrichmentMethod]": [
+      "enrichment of phosphorylated Protein"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "NT=LTQ Orbitrap Elite;AC=MS:1001910"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD008440": {
+    "Characteristics[Age]": [
+      "47Y-75Y",
+      "31Y-72Y",
+      "48Y-71Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "locally advanced non-metastatic colorectal cancer"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "colon"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[CollisionEnergy]": [
+      "35% NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "7 ppm"
+    ]
+  },
+  "PXD008722": {
+    "Characteristics[Age]": [
+      "43Y-60Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "Characteristics[CellType]": [
+      "cardiac"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "dilated left atria"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=oxidation;MT=variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "heart"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive HF;AC=MS:1002523"
+    ]
+  },
+  "PXD008840": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "stomach cancer"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "organism part"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "stomach"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=LTQ Orbitrap;AC=MS:1000449"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD008934": {
+    "Characteristics[Age]": [
+      "58Y",
+      "54Y",
+      "55Y",
+      "52Y",
+      "60Y",
+      "64Y",
+      "48Y",
+      "44Y",
+      "65Y",
+      "35Y",
+      "40Y",
+      "53Y",
+      "63Y",
+      "56Y",
+      "26Y",
+      "36Y",
+      "51Y",
+      "42Y",
+      "41Y",
+      "59Y",
+      "62Y",
+      "67Y",
+      "46Y",
+      "66Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellType]": [
+      "heart cell"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "ischemic cardiomyopathy",
+      "normal",
+      "cardiac hypertrophy",
+      "dilated cardiomyopathy",
+      "compensated hypertrophy"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "heart left ventricle"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Male",
+      "Female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "ischemic cardiomyopathy",
+      "normal",
+      "compensated hypertrophy",
+      "hypertrophic cardiomyopathy with reduced reduced ejection fraction",
+      "hypertrophic cardiomyopathy with preserved reduced ejection fraction",
+      "dilated cardiomyopathy"
+    ]
+  },
+  "PXD009157": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellType]": [
+      "schizonts"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127",
+      "TMT128",
+      "TMT129",
+      "TMT130",
+      "TMT131"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[Organism]": [
+      "plasmodium falciparum"
+    ],
+    "Characteristics[Treatment]": [
+      "RAP",
+      "DMSO"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002732;NT=Orbitrap Fusion Lumos"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD009602": {
+    "Characteristics[Age]": [
+      "70",
+      "82",
+      "68",
+      "72",
+      "58",
+      "60",
+      "54",
+      "78",
+      "48",
+      "67",
+      "39",
+      "73",
+      "76",
+      "71",
+      "66",
+      "63",
+      "53",
+      "84",
+      "57",
+      "81",
+      "79",
+      "69",
+      "62",
+      "27",
+      "85"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=unspecific cleavage;AC=MS:1001956"
+    ],
+    "Characteristics[Disease]": [
+      "colorectal adenocarcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "bulk tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "colon",
+      "sigmoid colon",
+      "rectum",
+      "caecum"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male",
+      "female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[Instrument]": [
+      "LTQ Orbitrap XL"
+    ]
+  },
+  "PXD009630": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "superficial spreading melanoma",
+      "nodular melanoma",
+      "acral lentiginous melanoma",
+      "other",
+      "unknown",
+      "lentigo maligna melanoma",
+      "mucosal"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[OrganismPart]": [
+      "trunk",
+      "head/neck",
+      "upper extremity",
+      "lower extremity",
+      "other",
+      "not applicable"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female",
+      "male"
+    ],
+    "Comment[CollisionEnergy]": [
+      "30% NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=HCD;AC=MS:1000422"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911",
+      "NT=Q Exactive Plus;AC=MS:1002634",
+      "NT=Q Exactive Plus;AC=MS:1002635",
+      "NT=Q Exactive Plus;AC=MS:1002636",
+      "NT=Q Exactive Plus;AC=MS:1002637",
+      "NT=Q Exactive Plus;AC=MS:1002638",
+      "NT=Q Exactive Plus;AC=MS:1002639",
+      "NT=Q Exactive Plus;AC=MS:1002640",
+      "NT=Q Exactive Plus;AC=MS:1002641",
+      "NT=Q Exactive Plus;AC=MS:1002642",
+      "NT=Q Exactive Plus;AC=MS:1002643",
+      "NT=Q Exactive Plus;AC=MS:1002644",
+      "NT=Q Exactive Plus;AC=MS:1002645",
+      "NT=Q Exactive Plus;AC=MS:1002646",
+      "NT=Q Exactive Plus;AC=MS:1002647",
+      "NT=Q Exactive Plus;AC=MS:1002648",
+      "NT=Q Exactive Plus;AC=MS:1002649",
+      "NT=Q Exactive Plus;AC=MS:1002650",
+      "NT=Q Exactive Plus;AC=MS:1002651",
+      "NT=Q Exactive Plus;AC=MS:1002652",
+      "NT=Q Exactive Plus;AC=MS:1002653",
+      "NT=Q Exactive Plus;AC=MS:1002654",
+      "NT=Q Exactive Plus;AC=MS:1002655",
+      "NT=Q Exactive Plus;AC=MS:1002656",
+      "NT=Q Exactive Plus;AC=MS:1002657",
+      "NT=Q Exactive Plus;AC=MS:1002658",
+      "NT=Q Exactive Plus;AC=MS:1002659",
+      "NT=Q Exactive Plus;AC=MS:1002660",
+      "NT=Q Exactive Plus;AC=MS:1002661",
+      "NT=Q Exactive Plus;AC=MS:1002662",
+      "NT=Q Exactive Plus;AC=MS:1002663",
+      "NT=Q Exactive Plus;AC=MS:1002664",
+      "NT=Q Exactive Plus;AC=MS:1002665",
+      "NT=Q Exactive Plus;AC=MS:1002666",
+      "NT=Q Exactive Plus;AC=MS:1002667",
+      "NT=Q Exactive Plus;AC=MS:1002668",
+      "NT=Q Exactive Plus;AC=MS:1002669",
+      "NT=Q Exactive Plus;AC=MS:1002670",
+      "NT=Q Exactive Plus;AC=MS:1002671",
+      "NT=Q Exactive Plus;AC=MS:1002672",
+      "NT=Q Exactive Plus;AC=MS:1002673",
+      "NT=Q Exactive Plus;AC=MS:1002674",
+      "NT=Q Exactive Plus;AC=MS:1002675",
+      "NT=Q Exactive Plus;AC=MS:1002676",
+      "NT=Q Exactive Plus;AC=MS:1002677",
+      "NT=Q Exactive Plus;AC=MS:1002678",
+      "NT=Q Exactive Plus;AC=MS:1002679",
+      "NT=Q Exactive Plus;AC=MS:1002680",
+      "NT=Q Exactive Plus;AC=MS:1002681",
+      "NT=Q Exactive Plus;AC=MS:1002682",
+      "NT=Q Exactive Plus;AC=MS:1002683",
+      "NT=Q Exactive Plus;AC=MS:1002684",
+      "NT=Q Exactive Plus;AC=MS:1002685",
+      "NT=Q Exactive Plus;AC=MS:1002686",
+      "NT=Q Exactive Plus;AC=MS:1002687",
+      "NT=Q Exactive Plus;AC=MS:1002688",
+      "NT=Q Exactive Plus;AC=MS:1002689",
+      "NT=Q Exactive Plus;AC=MS:1002690",
+      "NT=Q Exactive Plus;AC=MS:1002691",
+      "NT=Q Exactive Plus;AC=MS:1002692",
+      "NT=Q Exactive Plus;AC=MS:1002693",
+      "NT=Q Exactive Plus;AC=MS:1002694",
+      "NT=Q Exactive Plus;AC=MS:1002695",
+      "NT=Q Exactive Plus;AC=MS:1002696",
+      "NT=Q Exactive Plus;AC=MS:1002697",
+      "NT=Q Exactive Plus;AC=MS:1002698",
+      "NT=Q Exactive Plus;AC=MS:1002699",
+      "NT=Q Exactive Plus;AC=MS:1002700",
+      "NT=Q Exactive Plus;AC=MS:1002701",
+      "NT=Q Exactive Plus;AC=MS:1002702",
+      "NT=Q Exactive Plus;AC=MS:1002703",
+      "NT=Q Exactive Plus;AC=MS:1002704",
+      "NT=Q Exactive Plus;AC=MS:1002705",
+      "NT=Q Exactive Plus;AC=MS:1002706",
+      "NT=Q Exactive Plus;AC=MS:1002707",
+      "NT=Q Exactive Plus;AC=MS:1002708",
+      "NT=Q Exactive Plus;AC=MS:1002709",
+      "NT=Q Exactive Plus;AC=MS:1002710",
+      "NT=Q Exactive Plus;AC=MS:1002711",
+      "NT=Q Exactive Plus;AC=MS:1002712",
+      "NT=Q Exactive Plus;AC=MS:1002713",
+      "NT=Q Exactive Plus;AC=MS:1002714",
+      "NT=Q Exactive Plus;AC=MS:1002715",
+      "NT=Q Exactive Plus;AC=MS:1002716",
+      "NT=Q Exactive Plus;AC=MS:1002717",
+      "NT=Q Exactive Plus;AC=MS:1002718",
+      "NT=Q Exactive Plus;AC=MS:1002719",
+      "NT=Q Exactive Plus;AC=MS:1002720",
+      "NT=Q Exactive Plus;AC=MS:1002721",
+      "NT=Q Exactive Plus;AC=MS:1002722",
+      "NT=Q Exactive Plus;AC=MS:1002723",
+      "NT=Q Exactive Plus;AC=MS:1002724",
+      "NT=Q Exactive Plus;AC=MS:1002725",
+      "NT=Q Exactive Plus;AC=MS:1002726",
+      "NT=Q Exactive Plus;AC=MS:1002727",
+      "NT=Q Exactive Plus;AC=MS:1002728",
+      "NT=Q Exactive Plus;AC=MS:1002729",
+      "NT=Q Exactive Plus;AC=MS:1002730",
+      "NT=Q Exactive Plus;AC=MS:1002731",
+      "NT=Q Exactive Plus;AC=MS:1002732",
+      "NT=Q Exactive Plus;AC=MS:1002733",
+      "NT=Q Exactive Plus;AC=MS:1002734",
+      "NT=Q Exactive Plus;AC=MS:1002735",
+      "NT=Q Exactive Plus;AC=MS:1002736",
+      "NT=Q Exactive Plus;AC=MS:1002737",
+      "NT=Q Exactive Plus;AC=MS:1002738",
+      "NT=Q Exactive Plus;AC=MS:1002739",
+      "NT=Q Exactive Plus;AC=MS:1002740",
+      "NT=Q Exactive Plus;AC=MS:1002741",
+      "NT=Q Exactive Plus;AC=MS:1002742",
+      "NT=Q Exactive Plus;AC=MS:1002743"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD009815": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=trypsin/P;AC=MS:1001313"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "lysate"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[Organism]": [
+      "Saccharomyces cerevisiae"
+    ],
+    "Characteristics[SpikedCompound]": [
+      "CT=mixture;QY=10 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=50 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=100 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=250 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=500 amol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=1 fmol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=5 fmol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=10 fmol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=25 fmol;CN=UPS1;CV=Standards Research Group",
+      "CT=mixture;QY=50 fmol;CN=UPS1;CV=Standards Research Group"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.07 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "5 ppm"
+    ]
+  },
+  "PXD010154": {
+    "Characteristics[Age]": [
+      "40",
+      "63",
+      "65",
+      "73",
+      "56",
+      "77",
+      "26",
+      "74",
+      "60",
+      "38",
+      "48",
+      "52",
+      "20",
+      "39",
+      "59",
+      "64",
+      "21",
+      "80",
+      "41",
+      "23",
+      "69",
+      "82"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin",
+      "AC=MS:1001306;NT=Chymotrypsin",
+      "AC=MS:1001344;NT=Lys-C",
+      "NT=Asp-N;AC=MS:1001304",
+      "NT=Arg-C;AC=MS:1001303",
+      "NT=Glutamyl endopeptidase;AC=MS:1001917",
+      "AC=MS:1001309;NT=Lys-C",
+      "AC=MS:1001339;NT=Lys-C",
+      "AC=MS:1001334;NT=Lys-C",
+      "AC=MS:1001329;NT=Lys-C",
+      "AC=MS:1001324;NT=Lys-C",
+      "AC=MS:1001320;NT=Lys-C",
+      "AC=MS:1001316;NT=Lys-C",
+      "AC=MS:1001312;NT=Lys-C",
+      "AC=MS:1001343;NT=Lys-C",
+      "AC=MS:1001338;NT=Lys-C",
+      "AC=MS:1001333;NT=Lys-C",
+      "AC=MS:1001328;NT=Lys-C",
+      "AC=MS:1001323;NT=Lys-C",
+      "AC=MS:1001319;NT=Lys-C",
+      "AC=MS:1001315;NT=Lys-C",
+      "AC=MS:1001311;NT=Lys-C",
+      "AC=MS:1001342;NT=Lys-C",
+      "AC=MS:1001337;NT=Lys-C",
+      "AC=MS:1001332;NT=Lys-C",
+      "AC=MS:1001327;NT=Lys-C",
+      "AC=MS:1001322;NT=Lys-C",
+      "AC=MS:1001318;NT=Lys-C",
+      "AC=MS:1001314;NT=Lys-C",
+      "AC=MS:1001310;NT=Lys-C",
+      "AC=MS:1001341;NT=Lys-C",
+      "AC=MS:1001336;NT=Lys-C",
+      "AC=MS:1001331;NT=Lys-C",
+      "AC=MS:1001326;NT=Lys-C",
+      "AC=MS:1001321;NT=Lys-C",
+      "AC=MS:1001317;NT=Lys-C",
+      "AC=MS:1001313;NT=Lys-C",
+      "AC=MS:1001340;NT=Lys-C",
+      "AC=MS:1001335;NT=Lys-C",
+      "AC=MS:1001330;NT=Lys-C",
+      "AC=MS:1001325;NT=Lys-C"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "organism part"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "brain",
+      "adrenal gland",
+      "prostate",
+      "lung",
+      "testis",
+      "duodenum",
+      "small intestine",
+      "appendix/vermiform appendix",
+      "urinary bladder",
+      "gallbladder",
+      "esophagus",
+      "heart",
+      "lymph node",
+      "thyroid",
+      "endometrium/uterine endometrium",
+      "placenta",
+      "pancreas",
+      "ovary",
+      "salivary gland",
+      "smooth muscle",
+      "colon",
+      "fallopian tube/oviduct",
+      "tonsil",
+      "liver",
+      "stomach",
+      "fat/adipose tissue",
+      "rectum",
+      "kidney",
+      "bone marrow",
+      "pituitary/hypophysis",
+      "spleen"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Female",
+      "Male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.05 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD",
+      "AC=MS:1000133;NT=CID",
+      "AC=MS:1002631;NT=EThcd/ETD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002634;NT=Q Exactive Plus",
+      "AC=MS:1002732;NT=Orbitrap Fusion Lumos",
+      "AC=MS:1002523;NT=Q Exactive HF"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD010357": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "squamous cell lung cancer"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=fixed;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "lung"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive Plus;AC=MS:1001911"
+    ]
+  },
+  "PXD010429": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "squamous cell lung cancer"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127",
+      "TMT128",
+      "TMT129",
+      "TMT130",
+      "TMT131"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "lung"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 m/z"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive Plus;AC=MS:1001911"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD010603": {
+    "Characteristics[Age]": [
+      "80Y",
+      "79Y",
+      "78Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "Alzheimer's disease",
+      "normal"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl; MT=fixed; PP=Anywhere;AC=Unimod:4; TA=E"
+    ],
+    "Characteristics[OrganismPart]": [
+      "amygdala",
+      "cerebellum",
+      "caudate nucleus",
+      "entorhinal cortex",
+      "parietal lobe",
+      "middle frontal gyrus",
+      "superior temporal gyrus",
+      "Thalamus",
+      "visual cortex"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female",
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "Comment[FractionationMethod]": [
+      "NT=High-pH reversed-phase chromatography (hpHRP);AC=PRIDE:0000564"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 Da"
+    ],
+    "Comment[Instrument]": [
+      "NT=Orbitrap Fusion Lumos;AC=MS:1002732"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "25 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "Alzheimer's disease",
+      "normal"
+    ]
+  },
+  "PXD011050": {
+    "Characteristics[AlkylationReagent]": [
+      "IAA"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2"
+    ],
+    "Characteristics[CellType]": [
+      "prokaryotic cell"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin",
+      "AC=MS:1001314;NT=V8-DE"
+    ],
+    "Characteristics[Label]": [
+      "label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "culture supernatant CsCl fraction",
+      "culture supernatant",
+      "membrane"
+    ],
+    "Characteristics[Organism]": [
+      "Haloferax volcanii DS2"
+    ],
+    "Characteristics[ReductionReagent]": [
+      "DTT"
+    ],
+    "Characteristics[Strain]": [
+      "RR01",
+      "RR02",
+      "RR03",
+      "JS27",
+      "FH54",
+      "AF103",
+      "H53"
+    ],
+    "Comment[CollisionEnergy]": [
+      "27% NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=HCD;AC=MS:1002481"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002634;NT=Q Exactive Plus"
+    ]
+  },
+  "PXD011153": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "normal",
+      "schistosomiasis"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation; MT=Variable;AC=Unimod:35; TA=M"
+    ],
+    "Characteristics[OrganismPart]": [
+      "spleen"
+    ],
+    "Characteristics[Organism]": [
+      "Mus musculus"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=collision-induced dissociation;AC=MS:1000133",
+      "NT=collision-induced dissociation;AC=MS:1000134",
+      "NT=collision-induced dissociation;AC=MS:1000135",
+      "NT=collision-induced dissociation;AC=MS:1000136",
+      "NT=collision-induced dissociation;AC=MS:1000137"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD011175": {
+    "Characteristics[Age]": [
+      "39",
+      "51",
+      "71"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Lys-C;AC=MS:1001309"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "malignant melanoma"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[OrganismPart]": [
+      "human MM lymph node metastases tissues"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male"
+    ],
+    "Comment[CollisionEnergy]": [
+      "25% NCE"
+    ],
+    "Comment[EnrichmentMethod]": [
+      "enrichment of phosphorylated Protein"
+    ],
+    "Comment[FractionIdentifier]": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=HCD;AC=MS:1000422"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "NT=Orbitrap;AC=MS:1000484"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD011799": {
+    "Characteristics[AncestryCategory]": [
+      "caucasian"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "tumour associated B cells",
+      "peripheral B cells"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "melanoma"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127N",
+      "TMT127C",
+      "TMT128N",
+      "TMT128C",
+      "TMT129N",
+      "TMT129C",
+      "TMT130N",
+      "TMT130C",
+      "TMT131"
+    ],
+    "Characteristics[Modification]": [
+      "NT=TMT6plex;PP=Any N-term;AC=UNIMOD:737;MT=fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "B cells"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Treatment]": [
+      "mock",
+      "MCM"
+    ],
+    "Comment[EnrichmentMethod]": [
+      "no enrichment",
+      "enrichment of phosphorylated Protein"
+    ],
+    "Comment[FractionIdentifier]": [
+      "9",
+      "8",
+      "7",
+      "6",
+      "5",
+      "4",
+      "3",
+      "2",
+      "12",
+      "11",
+      "10",
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "10 ppm"
+    ],
+    "Comment[Instrument]": [
+      "NT=Orbitrap Fusion Lumos"
+    ],
+    "Comment[NumberOfMissedCleavages]": [
+      "1"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "0.01 Da"
+    ]
+  },
+  "PXD011967": {
+    "Characteristics[Age]": [
+      "81Y",
+      "38Y",
+      "72Y",
+      "51Y",
+      "23Y",
+      "57Y",
+      "80Y",
+      "31Y",
+      "73Y",
+      "46Y",
+      "67Y",
+      "42Y",
+      "58Y",
+      "27Y",
+      "83Y",
+      "60Y",
+      "45Y",
+      "37Y",
+      "61Y",
+      "87Y",
+      "52Y",
+      "not availableY",
+      "70Y",
+      "25Y",
+      "26Y",
+      "86Y",
+      "54Y",
+      "69Y",
+      "47Y",
+      "22Y",
+      "63Y",
+      "62Y",
+      "35Y",
+      "33Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Caucasian",
+      "African American",
+      "Asian"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001309;NT=Lys-C"
+    ],
+    "Characteristics[Disease]": [
+      "Normal"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127",
+      "TMT128",
+      "TMT129",
+      "TMT130",
+      "TMT131"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Muscle"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male",
+      "female"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.08 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002523;NT=Q Exactive HF"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD012131": {
+    "Characteristics[Age]": [
+      "80Y",
+      "79Y",
+      "78Y",
+      "85Y",
+      "86Y",
+      "84Y",
+      "81Y",
+      "74Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "Normal",
+      "Alzheimer's disease (stage VI)",
+      "Alzheimer's disease (stage III)"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "brain"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female",
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "82",
+      "83",
+      "84",
+      "85",
+      "86",
+      "87",
+      "88",
+      "89",
+      "90",
+      "91",
+      "92",
+      "93",
+      "94",
+      "95",
+      "96",
+      "97",
+      "98",
+      "99",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002732;NT=Orbitrap Fusion Lumos"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "Normal",
+      "Alzheimer's disease (stage VI)",
+      "Alzheimer's disease (stage III)"
+    ]
+  },
+  "PXD012143": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellType]": [
+      "schizonts"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127N",
+      "TMT127C",
+      "TMT128N",
+      "TMT128C",
+      "TMT129N",
+      "TMT129C",
+      "TMT130N",
+      "TMT130C",
+      "TMT131"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[Organism]": [
+      "plasmodium falciparum"
+    ],
+    "Characteristics[Time]": [
+      "30m",
+      "35m",
+      "15m"
+    ],
+    "Characteristics[Treatment]": [
+      "DMSO",
+      "RAP"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "HCD",
+      "MSA SPS"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002732;NT=Orbitrap Fusion Lumos"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD012203": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Non-demented control",
+      "Alzheimer's diseasemedial",
+      "Alzheimer's disease"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002624;NT=iTRAQ reagent 114",
+      "AC=MS:1002625;NT=iTRAQ reagent 115",
+      "AC=MS:1002626;NT=iTRAQ reagent 116",
+      "AC=MS:1002627;NT=iTRAQ reagent 117"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;MT=variable;TA=M;AC=UNIMOD:35"
+    ],
+    "Characteristics[OrganismPart]": [
+      "brain"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.6 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD012255": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "HCT 116"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "colon carcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "AC=UNIMOD:35;NT=Oxidation;MT=Variable;TA=M"
+    ],
+    "Characteristics[OrganismPart]": [
+      "colon"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.05 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002523;NT=Q Exactive HF"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD012307": {
+    "Characteristics[Age]": [
+      "24 months",
+      "3 months"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "label free"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Lungs"
+    ],
+    "Characteristics[Organism]": [
+      "mus musculus"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ]
+  },
+  "PXD012431": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Breast cancer"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "AC=UNIMOD:35;NT=Oxidation;TA=M;MT=Variable"
+    ],
+    "Characteristics[OrganismPart]": [
+      "axillary metastatic lymph nodes tissues",
+      "primary breast tumor tissues",
+      "adjacent breast tissues",
+      "non-tumor contralateral breast tissues"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "4.0 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000133;NT=CID"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1000639;NT=LTQ Orbitrap XL ETD"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD012755": {
+    "Characteristics[Age]": [
+      "30",
+      "60",
+      "39",
+      "22",
+      "1",
+      "11",
+      "28",
+      "8",
+      "4",
+      "2",
+      "5"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "White",
+      "Black"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Control",
+      "Autism Spectrum Disorder"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "AC=UNIMOD:35;NT=Oxidation;MT=Variable;TA=M"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Cerebellum CB",
+      "Cerebellum BA19"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.8 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001910;NT=LTQ Orbitrap Elite"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "25 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "Control",
+      "Autism Spectrum Disorder"
+    ]
+  },
+  "PXD012986": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "C2C12"
+    ],
+    "Characteristics[CellType]": [
+      "Myoblast"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;AC=UNIMOD:4;MT=fixed"
+    ],
+    "Characteristics[Organism]": [
+      "Mus musculus"
+    ],
+    "Characteristics[SpikedCompound]": [
+      "SP=Homo sapiens;CT=protein;QY=1 pmol;AC=P37840",
+      "SP=Homo sapiens;CT=protein;QY=10 pmol;AC=P37840",
+      "SP=Homo sapiens;CT=protein;QY=0.5 pmol;AC=P37840",
+      "SP=Homo sapiens;CT=protein;QY=0.1 pmol;AC=P37840",
+      "SP=Homo sapiens;CT=protein;QY=5 pmol;AC=P37840"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002523;NT=Q Exactive HF"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "5 ppm"
+    ]
+  },
+  "PXD013234": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251",
+      "NT=Lys-C;AC=MS:1001309"
+    ],
+    "Characteristics[Depletion]": [
+      "no depletion"
+    ],
+    "Characteristics[Disease]": [
+      "polycythemia vera",
+      "uninfected"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "blood serum"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionationMethod]": [
+      "no fractionation"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002877; NT=Q Exactive HF-X"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[Separation]": [
+      "AC=PRIDE:0000563;NT=Reversed-phase chromatography"
+    ]
+  },
+  "PXD013523": {
+    "Characteristics[Age]": [
+      "pT3a",
+      "pT3b",
+      "pT1a",
+      "pT1b",
+      "pT2b",
+      "pT2a"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellType]": [
+      "kidney cell"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "normal",
+      "Papillary Renal Cell Carcinomas"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Acetyl;AC=UNIMOD:1;PP=Protein N-term;MT=variable"
+    ],
+    "Characteristics[OrganismPart]": [
+      "kidney"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "Male",
+      "Female"
+    ],
+    "Characteristics[TumorSize]": [
+      "6.5cm",
+      "16cm",
+      "5cm",
+      "17cm",
+      "2.5cm",
+      "5.5cm",
+      "12.5cm",
+      "3.9cm",
+      "11cm",
+      "6.2cm",
+      "6cm",
+      "3.5cm",
+      "8.5cm",
+      "4.2cm",
+      "7.5cm"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive HF;AC=MS:1002523",
+      "NT=Q Exactive HF;AC=MS:1002524",
+      "NT=Q Exactive HF;AC=MS:1002525",
+      "NT=Q Exactive HF;AC=MS:1002526",
+      "NT=Q Exactive HF;AC=MS:1002527",
+      "NT=Q Exactive HF;AC=MS:1002528",
+      "NT=Q Exactive HF;AC=MS:1002529",
+      "NT=Q Exactive HF;AC=MS:1002530",
+      "NT=Q Exactive HF;AC=MS:1002531",
+      "NT=Q Exactive HF;AC=MS:1002532",
+      "NT=Q Exactive HF;AC=MS:1002533",
+      "NT=Q Exactive HF;AC=MS:1002534",
+      "NT=Q Exactive HF;AC=MS:1002535",
+      "NT=Q Exactive HF;AC=MS:1002536",
+      "NT=Q Exactive HF;AC=MS:1002537",
+      "NT=Q Exactive HF;AC=MS:1002538",
+      "NT=Q Exactive HF;AC=MS:1002539",
+      "NT=Q Exactive HF;AC=MS:1002540",
+      "NT=Q Exactive HF;AC=MS:1002541",
+      "NT=Q Exactive HF;AC=MS:1002542",
+      "NT=Q Exactive HF;AC=MS:1002543",
+      "NT=Q Exactive HF;AC=MS:1002544",
+      "NT=Q Exactive HF;AC=MS:1002545",
+      "NT=Q Exactive HF;AC=MS:1002546",
+      "NT=Q Exactive HF;AC=MS:1002547",
+      "NT=Q Exactive HF;AC=MS:1002548",
+      "NT=Q Exactive HF;AC=MS:1002549",
+      "NT=Q Exactive HF;AC=MS:1002550",
+      "NT=Q Exactive HF;AC=MS:1002551",
+      "NT=Q Exactive HF;AC=MS:1002552",
+      "NT=Q Exactive HF;AC=MS:1002553",
+      "NT=Q Exactive HF;AC=MS:1002554",
+      "NT=Q Exactive HF;AC=MS:1002555",
+      "NT=Q Exactive HF;AC=MS:1002556",
+      "NT=Q Exactive HF;AC=MS:1002557",
+      "NT=Q Exactive HF;AC=MS:1002558",
+      "NT=Q Exactive HF;AC=MS:1002559",
+      "NT=Q Exactive HF;AC=MS:1002560",
+      "NT=Q Exactive HF;AC=MS:1002561",
+      "NT=Q Exactive HF;AC=MS:1002562",
+      "NT=Q Exactive HF;AC=MS:1002563",
+      "NT=Q Exactive HF;AC=MS:1002564",
+      "NT=Q Exactive HF;AC=MS:1002565",
+      "NT=Q Exactive HF;AC=MS:1002566",
+      "NT=Q Exactive HF;AC=MS:1002567",
+      "NT=Q Exactive HF;AC=MS:1002568",
+      "NT=Q Exactive HF;AC=MS:1002569",
+      "NT=Q Exactive HF;AC=MS:1002570",
+      "NT=Q Exactive HF;AC=MS:1002571",
+      "NT=Q Exactive HF;AC=MS:1002572",
+      "NT=Q Exactive HF;AC=MS:1002573",
+      "NT=Q Exactive HF;AC=MS:1002574",
+      "NT=Q Exactive HF;AC=MS:1002575",
+      "NT=Q Exactive HF;AC=MS:1002576",
+      "NT=Q Exactive HF;AC=MS:1002577",
+      "NT=Q Exactive HF;AC=MS:1002578",
+      "NT=Q Exactive HF;AC=MS:1002579",
+      "NT=Q Exactive HF;AC=MS:1002580",
+      "NT=Q Exactive HF;AC=MS:1002581",
+      "NT=Q Exactive HF;AC=MS:1002582",
+      "NT=Q Exactive HF;AC=MS:1002583",
+      "NT=Q Exactive HF;AC=MS:1002584",
+      "NT=Q Exactive HF;AC=MS:1002585",
+      "NT=Q Exactive HF;AC=MS:1002586",
+      "NT=Q Exactive HF;AC=MS:1002587",
+      "NT=Q Exactive HF;AC=MS:1002588",
+      "NT=Q Exactive HF;AC=MS:1002589",
+      "NT=Q Exactive HF;AC=MS:1002590",
+      "NT=Q Exactive HF;AC=MS:1002591",
+      "NT=Q Exactive HF;AC=MS:1002592",
+      "NT=Q Exactive HF;AC=MS:1002593",
+      "NT=Q Exactive HF;AC=MS:1002594",
+      "NT=Q Exactive HF;AC=MS:1002595",
+      "NT=Q Exactive HF;AC=MS:1002596",
+      "NT=Q Exactive HF;AC=MS:1002597",
+      "NT=Q Exactive HF;AC=MS:1002598",
+      "NT=Q Exactive HF;AC=MS:1002599",
+      "NT=Q Exactive HF;AC=MS:1002600",
+      "NT=Q Exactive HF;AC=MS:1002601",
+      "NT=Q Exactive HF;AC=MS:1002602",
+      "NT=Q Exactive HF;AC=MS:1002603",
+      "NT=Q Exactive HF;AC=MS:1002604",
+      "NT=Q Exactive HF;AC=MS:1002605",
+      "NT=Q Exactive HF;AC=MS:1002606",
+      "NT=Q Exactive HF;AC=MS:1002607",
+      "NT=Q Exactive HF;AC=MS:1002608",
+      "NT=Q Exactive HF;AC=MS:1002609",
+      "NT=Q Exactive HF;AC=MS:1002610",
+      "NT=Q Exactive HF;AC=MS:1002611",
+      "NT=Q Exactive HF;AC=MS:1002612",
+      "NT=Q Exactive HF;AC=MS:1002613",
+      "NT=Q Exactive HF;AC=MS:1002614",
+      "NT=Q Exactive HF;AC=MS:1002615",
+      "NT=Q Exactive HF;AC=MS:1002616",
+      "NT=Q Exactive HF;AC=MS:1002617",
+      "NT=Q Exactive HF;AC=MS:1002618",
+      "NT=Q Exactive HF;AC=MS:1002619",
+      "NT=Q Exactive HF;AC=MS:1002620",
+      "NT=Q Exactive HF;AC=MS:1002621",
+      "NT=Q Exactive HF;AC=MS:1002622",
+      "NT=Q Exactive HF;AC=MS:1002623",
+      "NT=Q Exactive HF;AC=MS:1002624",
+      "NT=Q Exactive HF;AC=MS:1002625",
+      "NT=Q Exactive HF;AC=MS:1002626",
+      "NT=Q Exactive HF;AC=MS:1002627",
+      "NT=Q Exactive HF;AC=MS:1002628",
+      "NT=Q Exactive HF;AC=MS:1002629",
+      "NT=Q Exactive HF;AC=MS:1002630",
+      "NT=Q Exactive HF;AC=MS:1002631",
+      "NT=Q Exactive HF;AC=MS:1002632",
+      "NT=Q Exactive HF;AC=MS:1002633",
+      "NT=Q Exactive HF;AC=MS:1002634",
+      "NT=Q Exactive HF;AC=MS:1002635",
+      "NT=Q Exactive HF;AC=MS:1002636",
+      "NT=Q Exactive HF;AC=MS:1002637",
+      "NT=Q Exactive HF;AC=MS:1002638",
+      "NT=Q Exactive HF;AC=MS:1002639",
+      "NT=Q Exactive HF;AC=MS:1002640",
+      "NT=Q Exactive HF;AC=MS:1002641",
+      "NT=Q Exactive HF;AC=MS:1002642",
+      "NT=Q Exactive HF;AC=MS:1002643",
+      "NT=Q Exactive HF;AC=MS:1002644",
+      "NT=Q Exactive HF;AC=MS:1002645",
+      "NT=Q Exactive HF;AC=MS:1002646",
+      "NT=Q Exactive HF;AC=MS:1002647",
+      "NT=Q Exactive HF;AC=MS:1002648",
+      "NT=Q Exactive HF;AC=MS:1002649",
+      "NT=Q Exactive HF;AC=MS:1002650",
+      "NT=Q Exactive HF;AC=MS:1002651",
+      "NT=Q Exactive HF;AC=MS:1002652",
+      "NT=Q Exactive HF;AC=MS:1002653",
+      "NT=Q Exactive HF;AC=MS:1002654",
+      "NT=Q Exactive HF;AC=MS:1002655",
+      "NT=Q Exactive HF;AC=MS:1002656",
+      "NT=Q Exactive HF;AC=MS:1002657",
+      "NT=Q Exactive HF;AC=MS:1002658",
+      "NT=Q Exactive HF;AC=MS:1002659",
+      "NT=Q Exactive HF;AC=MS:1002660",
+      "NT=Q Exactive HF;AC=MS:1002661",
+      "NT=Q Exactive HF;AC=MS:1002662",
+      "NT=Q Exactive HF;AC=MS:1002663",
+      "NT=Q Exactive HF;AC=MS:1002664",
+      "NT=Q Exactive HF;AC=MS:1002665",
+      "NT=Q Exactive HF;AC=MS:1002666",
+      "NT=Q Exactive HF;AC=MS:1002667",
+      "NT=Q Exactive HF;AC=MS:1002668",
+      "NT=Q Exactive HF;AC=MS:1002669",
+      "NT=Q Exactive HF;AC=MS:1002670",
+      "NT=Q Exactive HF;AC=MS:1002671",
+      "NT=Q Exactive HF;AC=MS:1002672",
+      "NT=Q Exactive HF;AC=MS:1002673",
+      "NT=Q Exactive HF;AC=MS:1002674",
+      "NT=Q Exactive HF;AC=MS:1002675",
+      "NT=Q Exactive HF;AC=MS:1002676",
+      "NT=Q Exactive HF;AC=MS:1002677",
+      "NT=Q Exactive HF;AC=MS:1002678",
+      "NT=Q Exactive HF;AC=MS:1002679",
+      "NT=Q Exactive HF;AC=MS:1002680",
+      "NT=Q Exactive HF;AC=MS:1002681",
+      "NT=Q Exactive HF;AC=MS:1002682",
+      "NT=Q Exactive HF;AC=MS:1002683",
+      "NT=Q Exactive HF;AC=MS:1002684",
+      "NT=Q Exactive HF;AC=MS:1002685",
+      "NT=Q Exactive HF;AC=MS:1002686",
+      "NT=Q Exactive HF;AC=MS:1002687",
+      "NT=Q Exactive HF;AC=MS:1002688",
+      "NT=Q Exactive HF;AC=MS:1002689",
+      "NT=Q Exactive HF;AC=MS:1002690",
+      "NT=Q Exactive HF;AC=MS:1002691",
+      "NT=Q Exactive HF;AC=MS:1002692",
+      "NT=Q Exactive HF;AC=MS:1002693",
+      "NT=Q Exactive HF;AC=MS:1002694",
+      "NT=Q Exactive HF;AC=MS:1002695",
+      "NT=Q Exactive HF;AC=MS:1002696",
+      "NT=Q Exactive HF;AC=MS:1002697",
+      "NT=Q Exactive HF;AC=MS:1002698",
+      "NT=Q Exactive HF;AC=MS:1002699",
+      "NT=Q Exactive HF;AC=MS:1002700",
+      "NT=Q Exactive HF;AC=MS:1002701",
+      "NT=Q Exactive HF;AC=MS:1002702",
+      "NT=Q Exactive HF;AC=MS:1002703",
+      "NT=Q Exactive HF;AC=MS:1002704",
+      "NT=Q Exactive HF;AC=MS:1002705",
+      "NT=Q Exactive HF;AC=MS:1002706",
+      "NT=Q Exactive HF;AC=MS:1002707",
+      "NT=Q Exactive HF;AC=MS:1002708",
+      "NT=Q Exactive HF;AC=MS:1002709",
+      "NT=Q Exactive HF;AC=MS:1002710",
+      "NT=Q Exactive HF;AC=MS:1002711",
+      "NT=Q Exactive HF;AC=MS:1002712",
+      "NT=Q Exactive HF;AC=MS:1002713",
+      "NT=Q Exactive HF;AC=MS:1002714",
+      "NT=Q Exactive HF;AC=MS:1002715",
+      "NT=Q Exactive HF;AC=MS:1002716",
+      "NT=Q Exactive HF;AC=MS:1002717",
+      "NT=Q Exactive HF;AC=MS:1002718",
+      "NT=Q Exactive HF;AC=MS:1002719",
+      "NT=Q Exactive HF;AC=MS:1002720"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ]
+  },
+  "PXD013737": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellLine]": [
+      "pluripotent stem cell line"
+    ],
+    "Characteristics[CellType]": [
+      "Hepatic stem progenitor cells"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "Cell line"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "liver"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002523;NT=Q Exactive HF"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "6 ppm",
+      "6  ppm"
+    ]
+  },
+  "PXD013753": {
+    "Characteristics[Age]": [
+      "76.0",
+      "59.0",
+      "83.0",
+      "79.5"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Control",
+      "Alzheimer's Disease"
+    ],
+    "Characteristics[Label]": [
+      "TMT127N",
+      "TMT129N",
+      "TMT128N",
+      "TMT130N",
+      "TMT127C",
+      "TMT129C",
+      "TMT128C",
+      "TMT130C"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Brain"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Characteristics[PooledSample]": [
+      "TW1-Pool1-ctrl ApoE3/3 41/42",
+      "TW5-Pool5-ctrl ApoE3/3 17",
+      "TW3-Pool3-ctrl ApoE4/x 41/42",
+      "TW7-Pool7-ctrl ApoE4/x 17",
+      "TW2-Pool2-AD ApoE3/3 41/42",
+      "TW6-Pool6-AD ApoE3/3 17",
+      "TW4-Pool4-AD ApoE4/x 41/42",
+      "TW8-Pool7-AD ApoE4/x 17"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002523;NT=Q Exactive HF"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "Control",
+      "Alzheimer's Disease"
+    ]
+  },
+  "PXD013765": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellType]": [
+      "cerebellar",
+      "cutaneous"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "Melanoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "melanoma cerebral metastasis cells cytoplasm",
+      "melanoma cerebral metastasis cells nuclear extracts",
+      "cutaneous melanoma cells cytoplasm",
+      "cutaneous melanoma cells nuclear extracts",
+      "melanoma cerebral metastasis  cells cytoplasm",
+      "melanoma cerebral metastasis  cells nuclear extracts",
+      "melanoma cerebral metastasis cells supernatants",
+      "cutaneous melanoma cells supernatants",
+      "melanoma cerebral metastasis  cells supernatants"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[CollisionEnergy]": [
+      "30%"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FractionationMethod]": [
+      "NT=High-performance liquid chromatography;AC=PRIDE:0000565"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ]
+  },
+  "PXD013923": {
+    "Characteristics[Age]": [
+      "54Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "A375"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "malignant melanoma"
+    ],
+    "Characteristics[Label]": [
+      "SILAC heavy",
+      "SILAC medium",
+      "SILAC light"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female"
+    ],
+    "Characteristics[Treatment]": [
+      "none",
+      "control"
+    ],
+    "Comment[EnrichmentMethod]": [
+      "TIO2"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "6",
+      "7",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "Comment[FractionationMethod]": [
+      "NT=Strong cation-exchange chromatography (SCX);AC=PRIDE:0000561"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "FactorValue[Treatment]": [
+      "BRAF inhibitor dabrafenib",
+      "control",
+      "ERK inhibitor SCH772984",
+      "MEK inhibitor trametinib"
+    ]
+  },
+  "PXD014145": {
+    "Characteristics[Age]": [
+      "not applicable",
+      "58Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "not applicable",
+      "Caucasian"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "not applicable",
+      "A549"
+    ],
+    "Characteristics[CellType]": [
+      "not applicable",
+      "epithelial cell"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001313;NT=Trypsin/P"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "not applicable",
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "not applicable",
+      "Non-small cell lung carcinoma"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127N",
+      "TMT127C",
+      "TMT128N",
+      "TMT128C",
+      "TMT129N",
+      "TMT129C",
+      "TMT130N",
+      "TMT130C",
+      "TMT131N",
+      "TMT131C"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "not applicable",
+      "lung"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "not applicable",
+      "male"
+    ],
+    "Characteristics[Treatment]": [
+      "not applicable",
+      "siControl",
+      "siKMT9#1"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive Plus;AC=MS:1001911"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ],
+    "FactorValue[Treatment]": [
+      "not applicable",
+      "siControl",
+      "siKMT9#1"
+    ]
+  },
+  "PXD014528": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "E14Tg2a"
+    ],
+    "Characteristics[CellType]": [
+      "Embryonic stem cell"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Organism]": [
+      "Mus musculus"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "4.5 ppm"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1000484;NT=orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ]
+  },
+  "PXD014557": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Normal",
+      "Alzheimer's Disease"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127C",
+      "TMT127N",
+      "TMT128C",
+      "TMT128N",
+      "TMT129C",
+      "TMT129N",
+      "TMT130C",
+      "TMT130N",
+      "TMT131"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Brain"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female",
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "50",
+      "51",
+      "52",
+      "53",
+      "64",
+      "65",
+      "66",
+      "71",
+      "72"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1001911;NT=Q Exactive"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "Normal",
+      "Alzheimer's Disease"
+    ]
+  },
+  "PXD015744": {
+    "Characteristics[Age]": [
+      "64Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "adult"
+    ],
+    "Characteristics[Disease]": [
+      "pancreatic ductal adenocarcinoma (PDAC)"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;AC=UNIMOD:4;MT=fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "pancreas"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[CollisionEnergy]": [
+      "25 NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "20 ppm"
+    ],
+    "Comment[FragmentationMethod]": [
+      "HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "NT=Orbitrap;AC=MS:1000484"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "4.5 ppm"
+    ]
+  },
+  "PXD015957": {
+    "Characteristics[Age]": [
+      "53Y",
+      "25Y",
+      "54Y"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellLine]": [
+      "12T",
+      "108T",
+      "A375"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "metastatic melanoma tumor",
+      "malignant melanoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Acetyl;AC=UNIMOD:1;PP=Protein N-term;MT=variable"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "male",
+      "female"
+    ],
+    "Characteristics[SyntheticPeptide]": [
+      "not synthetic"
+    ],
+    "Characteristics[Treatment]": [
+      "IFNy",
+      "control",
+      "vector control",
+      "overexpressed both PSMB8 and PSMB9",
+      "overexpressed both PSMB8 and PSMB10",
+      "overexpressed both PSMB8 and PSMB11"
+    ],
+    "Comment[CollisionEnergy]": [
+      "25% NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FractionationMethod]": [
+      "no fractionation"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT= Q Exactive Plus;AC=MS:1002634"
+    ],
+    "FactorValue[Treatment]": [
+      "IFNy",
+      "control",
+      "vector control",
+      "overexpressed both PSMB8 and PSMB9",
+      "overexpressed both PSMB8 and PSMB10",
+      "overexpressed both PSMB8 and PSMB11"
+    ]
+  },
+  "PXD016002": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Depletion]": [
+      "depletion"
+    ],
+    "Characteristics[Disease]": [
+      "normal",
+      "leptomeningeal melanoma metastases"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127",
+      "TMT128",
+      "TMT129",
+      "TMT130",
+      "TMT131"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[OrganismPart]": [
+      "cerebrospinal fluid"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "not applicable",
+      "female",
+      "male"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "Comment[FractionationMethod]": [
+      "NT=Reversed-phase chromatography (RP);AC=PRIDE:0000563"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive Plus;AC=MS:1002634"
+    ],
+    "Comment[Separation]": [
+      "AC=PRIDE:0000563;NT=Reversed-phase chromatography"
+    ]
+  },
+  "PXD016837": {
+    "Characteristics[Age]": [
+      "31Y"
+    ],
+    "Characteristics[AncestryCategory]": [
+      "Caucasian"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "MDA-MB-435S"
+    ],
+    "Characteristics[CellType]": [
+      "melanocyte"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Disease]": [
+      "ductal carcinoma"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Melanocyte"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Characteristics[Sex]": [
+      "female"
+    ],
+    "Characteristics[SyntheticPeptide]": [
+      "not synthetic"
+    ],
+    "Comment[FractionIdentifier]": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "1",
+      "2"
+    ],
+    "Comment[FractionationMethod]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 Da"
+    ],
+    "Comment[Instrument]": [
+      "NT=LTQ Orbitrap Elite;AC=MS:1001910"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "5 ppm"
+    ]
+  },
+  "PXD017035": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=unspecific cleavage;AC=MS:1001956"
+    ],
+    "Characteristics[Label]": [
+      "NT=label free sample;AC=MS:1002038"
+    ],
+    "Characteristics[MaterialType]": [
+      "bacterial strain"
+    ],
+    "Characteristics[Organism]": [
+      "Anaerostipes caccae",
+      "Bacteroides thetaiotaomicron",
+      "Bifidobacterium longum",
+      "Blautia producta",
+      "Clostridium butyricum",
+      "clostridium",
+      "Escherichia coli K-12",
+      "lactobacillus"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive HF;AC=MS:1002523"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ]
+  },
+  "PXD017201": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "NT=Trypsin;AC=MS:1001251"
+    ],
+    "Characteristics[Compound]": [
+      "drug MAPK-inhibitors",
+      "drug immune checkpoint inhibitors",
+      "control"
+    ],
+    "Characteristics[Depletion]": [
+      "depletion"
+    ],
+    "Characteristics[Disease]": [
+      "metastatic cutaneous melanoma"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127N",
+      "TMT127C",
+      "TMT128N",
+      "TMT128C",
+      "TMT129N",
+      "TMT129C",
+      "TMT130N",
+      "TMT130C",
+      "TMT131"
+    ],
+    "Characteristics[MaterialType]": [
+      "tissue"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Oxidation;TA=M;AC=UNIMOD:35;MT=variable"
+    ],
+    "Characteristics[OrganismPart]": [
+      "blood plasma"
+    ],
+    "Characteristics[Organism]": [
+      "Homo sapiens"
+    ],
+    "Comment[CollisionEnergy]": [
+      "30% NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70",
+      "71",
+      "72"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive;AC=MS:1001911"
+    ],
+    "FactorValue[Compound]": [
+      "drug MAPK-inhibitors",
+      "drug immune checkpoint inhibitors",
+      "control"
+    ]
+  },
+  "PXD018117": {
+    "Characteristics[Bait]": [
+      "E",
+      "EGFP",
+      "EV",
+      "M",
+      "N",
+      "nsp1",
+      "nsp10",
+      "nsp11",
+      "nsp12",
+      "nsp13",
+      "nsp14",
+      "nsp15",
+      "nsp2",
+      "nsp4",
+      "nsp5",
+      "nsp5_C145A",
+      "nsp6 (not used)",
+      "nsp6",
+      "nsp7",
+      "nsp8",
+      "nsp9",
+      "orf10",
+      "orf3a",
+      "orf3b",
+      "orf6",
+      "orf7a",
+      "orf7b",
+      "orf8",
+      "orf9b",
+      "orf9c (protein14)",
+      "S"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "Characteristics[CellLine]": [
+      "HEK293T"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[DevelopmentalStage]": [
+      "fetus"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;AC=UNIMOD:4;MT=fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "kidney"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive Plus;AC=MS:1002634"
+    ]
+  },
+  "PXD018357": {
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "Control",
+      "SARS-Cov2_infected"
+    ],
+    "Characteristics[Label]": [
+      "TMT126",
+      "TMT127C",
+      "TMT127N",
+      "TMT128C",
+      "TMT128N",
+      "TMT129C",
+      "TMT129N",
+      "TMT130C",
+      "TMT130N",
+      "TMT131"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "Caco-2 cells"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.5 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002732;NT=Orbitrap Fusion Lumos"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "20 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "Control",
+      "SARS-Cov2_infected"
+    ]
+  },
+  "PXD018594": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CellLine]": [
+      "Vero E6"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "normal"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[OrganismPart]": [
+      "kidney"
+    ],
+    "Characteristics[Organism]": [
+      "Chlorocebus sabaeus"
+    ],
+    "Characteristics[Time]": [
+      "1 day",
+      "2 day",
+      "2 days",
+      "3 days",
+      "4 days",
+      "7 days"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.02 Da"
+    ],
+    "Comment[Instrument]": [
+      "NT=Q Exactive HF;AC=MS:1002523"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "5 ppm"
+    ]
+  },
+  "PXD019113": {
+    "Characteristics[BiologicalReplicate]": [
+      "not applicable",
+      "1",
+      "2",
+      "3"
+    ],
+    "Characteristics[CellLine]": [
+      "Vero E6"
+    ],
+    "Characteristics[CellType]": [
+      "epithelial"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "normal"
+    ],
+    "Characteristics[Label]": [
+      "AC=MS:1002038;NT=label free sample"
+    ],
+    "Characteristics[MaterialType]": [
+      "cell"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;TA=C;MT=fixed;AC=UNIMOD:4"
+    ],
+    "Characteristics[OrganismPart]": [
+      "kidney"
+    ],
+    "Characteristics[Organism]": [
+      "Chlorocebus sabaeus"
+    ],
+    "Comment[CollisionEnergy]": [
+      "27% NCE",
+      "30% NCE"
+    ],
+    "Comment[EnrichmentMethod]": [
+      "no enrichment",
+      "enrichment of phosphorylated Protein"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentationMethod]": [
+      "AC=MS:1000422;NT=HCD"
+    ],
+    "Comment[Instrument]": [
+      "NT=Orbitrap Exploris 480;AC=MS:1003028"
+    ],
+    "Comment[MS2MassAnalyzer]": [
+      "AC=MS:1000484; NT=Orbitrap"
+    ]
+  },
+  "PXD020187": {
+    "Characteristics[BiologicalReplicate]": [
+      "1"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin"
+    ],
+    "Characteristics[Disease]": [
+      "native_1",
+      "native_2",
+      "native_3",
+      "native_4",
+      "native_5",
+      "decellularized_1",
+      "decellularized_2",
+      "decellularized_3",
+      "decellularized_4",
+      "decellularized_5"
+    ],
+    "Characteristics[Label]": [
+      "label free"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "human umbilical cord (hUC)"
+    ],
+    "Characteristics[Organism]": [
+      "homo sapiens"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1"
+    ],
+    "Comment[FragmentMassTolerance]": [
+      "0.05 Da"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1000447;NT=LTQ"
+    ],
+    "Comment[PrecursorMassTolerance]": [
+      "10 ppm"
+    ],
+    "FactorValue[Disease]": [
+      "native_1",
+      "native_2",
+      "native_3",
+      "native_4",
+      "native_5",
+      "decellularized_1",
+      "decellularized_2",
+      "decellularized_3",
+      "decellularized_4",
+      "decellularized_5"
+    ]
+  },
+  "PXD021874": {
+    "Characteristics[AlkylationReagent]": [
+      "IAA"
+    ],
+    "Characteristics[BiologicalReplicate]": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "Characteristics[CellType]": [
+      "prokaryotic cell"
+    ],
+    "Characteristics[CleavageAgent]": [
+      "AC=MS:1001251;NT=Trypsin",
+      "AC=MS:1001314;NT=V8-DE"
+    ],
+    "Characteristics[Label]": [
+      "label free sample"
+    ],
+    "Characteristics[Modification]": [
+      "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed"
+    ],
+    "Characteristics[OrganismPart]": [
+      "cytosol",
+      "membrane",
+      "culture supernatant"
+    ],
+    "Characteristics[Organism]": [
+      "Haloferax volcanii DS2"
+    ],
+    "Characteristics[ReductionReagent]": [
+      "DTT"
+    ],
+    "Characteristics[Strain]": [
+      "H53",
+      "agl15::trp",
+      "aglB::trp"
+    ],
+    "Comment[CollisionEnergy]": [
+      "25%; 30%; 35% NCE"
+    ],
+    "Comment[FractionIdentifier]": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "Comment[FragmentationMethod]": [
+      "NT=HCD;AC=MS:1002481"
+    ],
+    "Comment[Instrument]": [
+      "AC=MS:1002523;NT=Q Exactive HF"
+    ]
+  }
+}
