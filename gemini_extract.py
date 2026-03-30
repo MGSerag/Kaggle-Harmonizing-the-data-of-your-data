@@ -13,7 +13,7 @@ SRC_DIR = ROOT / "src"
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
-from sdrf_hybrid.gemini_client import GeminiModelConfig
+from sdrf_hybrid.gemini_client import GeminiJSONClient, GeminiModelConfig
 from sdrf_hybrid.pipeline import PipelineConfig, run_pipeline
 
 
@@ -30,12 +30,13 @@ def main() -> None:
         help="PubText directories to search, in priority order. Repeat to add multiple.",
     )
     parser.add_argument("--max-pxds", type=int, default=None)
-    parser.add_argument("--stage1-model", default="gemini-3.1-pro")
-    parser.add_argument("--stage2-model", default="gemini-3.1-pro")
+    parser.add_argument("--stage1-model", default="gemini-3.1-flash-lite-preview")
+    parser.add_argument("--stage2-model", default="gemini-3.1-flash-lite-preview")
     parser.add_argument("--disable-stage1", action="store_true")
     parser.add_argument("--disable-stage2", action="store_true")
     parser.add_argument("--disable-rules", action="store_true")
     parser.add_argument("--disable-global-fallbacks", action="store_true")
+    parser.add_argument("--usage-report-json", default=None)
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -55,9 +56,19 @@ def main() -> None:
         use_global_fallbacks=not args.disable_global_fallbacks,
         max_pxds=args.max_pxds,
     )
-    prediction_df = run_pipeline(template_df=template_df, config=config)
+    llm_required = not args.disable_stage1 or not args.disable_stage2
+    client = GeminiJSONClient() if llm_required else None
+    prediction_df = run_pipeline(template_df=template_df, config=config, client=client)
     prediction_df.to_csv(args.output, index=False)
     print(f"Saved submission to {args.output}")
+    if client is not None:
+        print(client.format_usage_report())
+        if args.usage_report_json:
+            import json
+
+            with open(args.usage_report_json, "w", encoding="utf-8") as handle:
+                json.dump(client.get_usage_report(), handle, indent=2)
+            print(f"Saved usage report to {args.usage_report_json}")
 
 
 if __name__ == "__main__":

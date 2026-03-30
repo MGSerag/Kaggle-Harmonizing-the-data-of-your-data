@@ -13,7 +13,7 @@ SRC_DIR = ROOT / "src"
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
-from sdrf_hybrid.gemini_client import GeminiModelConfig
+from sdrf_hybrid.gemini_client import GeminiJSONClient, GeminiModelConfig
 from sdrf_hybrid.metric import score_frames
 from sdrf_hybrid.pipeline import PipelineConfig, run_pipeline
 from sdrf_hybrid.schema import blank_prediction_frame, load_submission_schema
@@ -69,9 +69,10 @@ def main() -> None:
     parser.add_argument("--metrics-output", default="data/train_eval_metrics.csv")
     parser.add_argument("--solution-output", default="data/train_solution.csv")
     parser.add_argument("--mode", choices=["hybrid", "lookup", "rules", "llm_only"], default="lookup")
-    parser.add_argument("--stage1-model", default="gemini-3.1-pro")
-    parser.add_argument("--stage2-model", default="gemini-3.1-pro")
+    parser.add_argument("--stage1-model", default="gemini-3.1-flash-lite-preview")
+    parser.add_argument("--stage2-model", default="gemini-3.1-flash-lite-preview")
     parser.add_argument("--max-pxds", type=int, default=None)
+    parser.add_argument("--usage-report-json", default=None)
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -98,8 +99,18 @@ def main() -> None:
             max_pxds=args.max_pxds,
             **mode_flags,
         )
-        prediction_df = run_pipeline(template_df=template_df, config=config)
+        llm_required = mode_flags["use_stage1_llm"] or mode_flags["use_stage2_llm"]
+        client = GeminiJSONClient() if llm_required else None
+        prediction_df = run_pipeline(template_df=template_df, config=config, client=client)
         prediction_df.to_csv(args.prediction_output, index=False)
+        if client is not None:
+            print(client.format_usage_report())
+            if args.usage_report_json:
+                import json
+
+                with open(args.usage_report_json, "w", encoding="utf-8") as handle:
+                    json.dump(client.get_usage_report(), handle, indent=2)
+                print(f"Saved usage report to {args.usage_report_json}")
 
     result = score_frames(solution_df=solution_df, submission_df=prediction_df, row_id_column_name="ID")
     result.detailed_metrics.to_csv(args.metrics_output, index=False)
